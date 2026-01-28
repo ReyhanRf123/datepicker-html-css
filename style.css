@@ -1,0 +1,85 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f4f4;
+    padding: 2rem;
+}
+
+/* Wrapper */
+.datepicker-wrapper {
+    width: 260px;
+    position: relative;
+}
+
+/* Input */
+.date-input {
+    display: flex;
+    border: 2px solid #000;
+}
+
+.date-input input {
+    flex: 1;
+    padding: 0.5rem;
+    border: none;
+    outline: none;
+}
+
+.calendar-btn {
+    width: 40px;
+    border: none;
+    border-left: 2px solid #000;
+    background: #fff;
+    cursor: pointer;
+}
+
+/* Calendar box */
+.calendar {
+    border: 2px solid #000;
+    margin-top: 0.5rem;
+    padding: 0.5rem;
+    background: #fff;
+}
+
+/* Header */
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+
+.calendar-header button {
+    background: none;
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+/* Days */
+.calendar-days,
+.calendar-dates {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    text-align: center;
+}
+
+.calendar-days span {
+    font-weight: bold;
+    margin-bottom: 0.3rem;
+}
+
+/* Dates */
+.calendar-dates span {
+    padding: 0.4rem 0;
+    border: 1px solid #ccc;
+    font-size: 0.9rem;
+}
+
+.calendar-dates .empty {
+    border: none;
+}
